@@ -59,13 +59,7 @@ const About = () => (
         </FadeIn>
 
         <FadeIn delay={200}>
-          <div
-            style={{
-              display: 'grid',
-              gridTemplateColumns: 'repeat(3, 1fr)',
-              gap: 24,
-            }}
-          >
+          <div className="stat-grid">
             {[
               { num: '770+', label: 'Teams at CodeExtreme' },
               { num: 'Top 7', label: 'Competition finish' },
@@ -93,15 +87,7 @@ const About = () => (
     {/* ══ Company ══ */}
     <section className="section">
       <div className="container">
-        <div
-          style={{
-            display: 'grid',
-            gridTemplateColumns: '1fr 1fr',
-            gap: 64,
-            alignItems: 'start',
-            maxWidth: 960,
-          }}
-        >
+        <div className="split">
           <FadeIn>
             <span className="label">The Company</span>
             <h2 style={{ marginTop: 10, marginBottom: 16 }}>

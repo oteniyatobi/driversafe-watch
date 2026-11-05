@@ -71,15 +71,7 @@ const ForFleets = () => (
     {/* ══ The Problem ══ */}
     <section className="section section--alt">
       <div className="container">
-        <div
-          style={{
-            display: 'grid',
-            gridTemplateColumns: '1fr 1fr',
-            gap: 64,
-            alignItems: 'start',
-            maxWidth: 960,
-          }}
-        >
+        <div className="split">
           <FadeIn>
             <span className="label">The Problem</span>
             <h2 style={{ marginTop: 10, marginBottom: 16 }}>

@@ -199,15 +199,7 @@ const Home = () => (
           </div>
         </FadeIn>
 
-        <div
-          style={{
-            display: 'grid',
-            gridTemplateColumns: 'repeat(3, 1fr)',
-            gap: 32,
-            maxWidth: 680,
-            margin: '0 auto',
-          }}
-        >
+        <div className="stat-grid stat-grid--narrow">
           <FadeIn><Stat value={770} suffix="+" label="Teams at CodeExtreme" /></FadeIn>
           <FadeIn delay={100}><Stat value={7} suffix="" label="Our finishing position" /></FadeIn>
           <FadeIn delay={200}><Stat value={6} suffix="" label="Countries in East Africa served" /></FadeIn>

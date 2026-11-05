@@ -195,7 +195,30 @@ h3 { font-size: 1.125rem; letter-spacing: -0.01em; }
 .grid-2 { display: grid; grid-template-columns: repeat(2, 1fr); gap: 24px; }
 
 @media (max-width: 1024px) { .grid-3 { grid-template-columns: repeat(2, 1fr); } }
+@media (min-width: 641px) and (max-width: 1024px) { .grid-3 > :last-child:nth-child(odd) { grid-column: 1 / -1; } }
 @media (max-width: 640px)  { .grid-3, .grid-2 { grid-template-columns: 1fr; } }
+
+/* Two-column page layouts: side by side on desktop, stacked below 900px */
+.split {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  gap: 64px;
+  align-items: start;
+  max-width: 960px;
+}
+.split--center { align-items: center; }
+.split--aside  { grid-template-columns: minmax(0, 1fr) 380px; }
+
+@media (max-width: 900px) {
+  .split, .split--aside { grid-template-columns: minmax(0, 1fr); gap: 40px; max-width: 640px; }
+}
+
+.stat-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 24px; }
+.stat-grid--narrow { gap: 32px; max-width: 680px; margin: 0 auto; }
+
+@media (max-width: 640px) {
+  .stat-grid { grid-template-columns: minmax(0, 1fr); gap: 16px; }
+}
 
 /* ── Feature icon ── */
 .feat-icon {
@@ -412,7 +435,7 @@ h3 { font-size: 1.125rem; letter-spacing: -0.01em; }
   position: fixed;
   inset: 0;
   background: rgba(10,37,64,0.45);
-  z-index: 198;
+  z-index: 201;
   opacity: 0;
   transition: opacity 0.2s ease;
 }
@@ -423,7 +446,7 @@ h3 { font-size: 1.125rem; letter-spacing: -0.01em; }
   top: 0; right: 0; bottom: 0;
   width: min(320px, 85vw);
   background: var(--white);
-  z-index: 199;
+  z-index: 202;
   padding: 24px;
   display: flex;
   flex-direction: column;
@@ -465,7 +488,7 @@ h3 { font-size: 1.125rem; letter-spacing: -0.01em; }
 
 .nav__drawer-cta { margin-top: 16px; }
 
-@media (max-width: 768px) {
+@media (max-width: 900px) {
   .nav__links { display: none; }
   .nav__right .btn { display: none; }
   .nav__burger { display: flex; }
@@ -808,3 +831,24 @@ h3 { font-size: 1.125rem; letter-spacing: -0.01em; }
 
 .max-w-lg { max-width: 540px; }
 .max-w-xl { max-width: 680px; }
+
+/* ── Small screens ── */
+@media (max-width: 640px) {
+  .section-hd, .section-hd--center { margin-bottom: 32px; }
+  .card { padding: 24px 20px; }
+  .roi-block { padding: 22px 20px; }
+  .hero { padding: 104px 0 56px; }
+  .hero__title, .display { font-size: clamp(2.125rem, 10vw, 2.75rem); }
+  .hero__sub, .body-lg { font-size: 1.0625rem; }
+  .nav__inner { padding: 0 16px; }
+  .scroll-top { bottom: 16px; right: 16px; }
+  .not-found__code { font-size: 5rem; }
+
+  /* iOS zooms the page when a focused field is under 16px */
+  .form-input, .form-select, .form-textarea { font-size: 1rem; }
+}
+
+@media (max-width: 480px) {
+  .hero__actions .btn { width: 100%; }
+  .proto__frame { padding: 14px; }
+}

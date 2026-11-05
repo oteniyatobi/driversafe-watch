@@ -259,15 +259,7 @@ const Product = () => (
     {/* ══ How Detection Works ══ */}
     <section className="section">
       <div className="container">
-        <div
-          style={{
-            display: 'grid',
-            gridTemplateColumns: '1fr 1fr',
-            gap: 64,
-            alignItems: 'center',
-            maxWidth: 960,
-          }}
-        >
+        <div className="split split--center">
           <FadeIn>
             <span className="label">Detection</span>
             <h2 style={{ marginTop: 10, marginBottom: 16 }}>

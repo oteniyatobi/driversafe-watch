@@ -74,15 +74,7 @@ const ContactDemo = () => {
       {/* ══ Form + Contact Info ══ */}
       <section className="section section--alt">
         <div className="container">
-          <div
-            style={{
-              display: 'grid',
-              gridTemplateColumns: '1fr 380px',
-              gap: 64,
-              alignItems: 'start',
-              maxWidth: 960,
-            }}
-          >
+          <div className="split split--aside">
             {/* Form */}
             <FadeIn>
               {status === 'sent' ? (
