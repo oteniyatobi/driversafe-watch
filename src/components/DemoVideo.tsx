@@ -24,8 +24,8 @@ const DemoVideo = () => {
             <div className="relative w-full" style={{ paddingBottom: '56.25%' }}>
               <iframe
                 className="absolute inset-0 h-full w-full"
-                src="https://drive.google.com/file/d/19HsqxmRDkw-ucz9GCMC3R9I0Q0zksnqk/preview"
-                title="DriverWatch Demo"
+                src="https://drive.google.com/file/d/1TBMR9Sc3MuS70Jcp5zAKiaA4ZnM7NPWk/preview"
+                title="DriverWatch Explainer"
                 allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
                 allowFullScreen
               />
