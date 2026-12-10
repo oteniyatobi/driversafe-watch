@@ -155,7 +155,6 @@ export const PRIVACY_SECTIONS = [
         'Secret server keys stay on our servers and are never sent to your browser.',
         'Fleet managers can only reach the data of their own company.',
       ] },
-      { type: 'p', text: 'Recording videos are stored at long, hard to guess web addresses. Anyone who has the exact address of a recording could open it, so please do not share those addresses.' },
       { type: 'p', text: 'No system is perfectly secure. If we learn of a breach that affects your personal information, we will tell you and the relevant authority as the law requires.' },
     ],
   },

@@ -41,7 +41,7 @@ const Footer = () => (
       </div>
 
       <div className="footer__bottom">
-        <span>© {new Date().getFullYear()} DriverWatch Ltd. All rights reserved.</span>
+        <span>© {new Date().getFullYear()} Auracle Stacks. All rights reserved.</span>
         <span>
           Powered by <strong className="footer__powered">Auracle Stacks</strong>
         </span>

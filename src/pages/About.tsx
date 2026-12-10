@@ -94,7 +94,7 @@ const About = () => (
               Registered, accountable, and building for the long term.
             </h2>
             <p className="body" style={{ marginBottom: 16 }}>
-              driverwatch is registered with the Rwanda Development Board (RDB),
+              DriverWatch is built by Auracle Stacks, registered with the Rwanda Development Board (RDB),
               which means it operates as a formal company, not a side project or
               a prototype waiting for permission to exist.
             </p>
