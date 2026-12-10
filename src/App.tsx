@@ -4,6 +4,7 @@ import Product from './pages/Product';
 import ForFleets from './pages/ForFleets';
 import About from './pages/About';
 import ContactDemo from './pages/ContactDemo';
+import Privacy from './pages/Privacy';
 import NotFound from './pages/NotFound';
 
 const App = () => (
@@ -14,6 +15,7 @@ const App = () => (
       <Route path="/for-fleets" element={<ForFleets />} />
       <Route path="/about" element={<About />} />
       <Route path="/contact" element={<ContactDemo />} />
+      <Route path="/privacy" element={<Privacy />} />
       <Route path="*" element={<NotFound />} />
     </Routes>
   </BrowserRouter>

@@ -36,6 +36,7 @@ const Footer = () => (
           <p className="footer__col-head">Company</p>
           <span className="footer__link" style={{ cursor: 'default' }}>Registered in Rwanda</span>
           <span className="footer__link" style={{ cursor: 'default' }}>RDB Registered</span>
+          <Link to="/privacy" className="footer__link">Privacy</Link>
         </div>
       </div>
 
